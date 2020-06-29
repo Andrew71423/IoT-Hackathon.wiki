@@ -22,11 +22,12 @@ Team: Alessio Dal Cero, Robert Moleda, Damiano Squillante, Alex Maks, Andreas Kn
 
 ## Projektstruktur:
 
+### [1. Teamaufteilung](https://github.com/Andrew71423/IoT-Hackathon/wiki/1.-Teamaufteilung)
 
-### 2. Konzeption/Anwendungsidee
+### [2. Konzeption/Anwendungsidee](https://github.com/Andrew71423/IoT-Hackathon/wiki/2.-Konzeption-und-Anwendungsidee)
 
-### 3. Vorgehen Prototyp Implementierung
+### [3. Vorgehen Prototyp Implementierung](https://github.com/Andrew71423/IoT-Hackathon/wiki/3.-Vorgehen-Prototyp-Implementierung)
 
-### 4. Bezug zu den Inhalten der IoT Vorlesung
+### [4. Bezug zu den Inhalten der IoT Vorlesung](https://github.com/Andrew71423/IoT-Hackathon/wiki/4.-Bezug-zu-den-Inhalten-der-IoT-Vorlesung)
 
-### 5. Anhang
+### [5. Anhang](https://github.com/Andrew71423/IoT-Hackathon/wiki/5.-Anhang)

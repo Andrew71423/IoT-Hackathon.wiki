@@ -22,7 +22,6 @@ Team: Alessio Dal Cero, Robert Moleda, Damiano Squillante, Alex Maks, Andreas Kn
 
 ## Projektstruktur:
 
-### 1. Einleitung & Teamaufteilung
 
 ### 2. Konzeption/Anwendungsidee
 

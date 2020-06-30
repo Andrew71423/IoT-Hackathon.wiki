@@ -41,6 +41,8 @@ June, 30th, 2020 - HHZ Böblingen, Prof. Decker
 
 [3. Vorgehen Prototyp Implementierung](https://github.com/Andrew71423/IoT-Hackathon/wiki/3.-Vorgehen-Prototyp-Implementierung)
 
-[4. Bezug zu den Inhalten der IoT Vorlesung](https://github.com/Andrew71423/IoT-Hackathon/wiki/4.-Bezug-zu-den-Inhalten-der-IoT-Vorlesung)
+[4. MVP](https://github.com/Andrew71423/IoT-Hackathon/wiki/4.-MVP)
 
-[5. Anhang](https://github.com/Andrew71423/IoT-Hackathon/wiki/5.-Anhang)
+[5. Bezug zu den Inhalten der IoT Vorlesung](https://github.com/Andrew71423/IoT-Hackathon/wiki/5.-Bezug-zu-den-Inhalten-der-IoT-Vorlesung)
+
+[6. Anhang](https://github.com/Andrew71423/IoT-Hackathon/wiki/6.-Anhang)

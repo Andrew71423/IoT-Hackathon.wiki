@@ -37,12 +37,12 @@ June, 30th, 2020 - HHZ Böblingen, Prof. Decker
 
 [2. Konzeption/Anwendungsidee](https://github.com/Andrew71423/IoT-Hackathon/wiki/2.-Konzeption-und-Anwendungsidee)
 
-[2.1 Service Design](https://github.com/Andrew71423/IoT-Hackathon/wiki/2.1-Service-Design)
+[3. Service Design](https://github.com/Andrew71423/IoT-Hackathon/wiki/3.-Service-Design)
 
-[3. Vorgehen Prototyp Implementierung](https://github.com/Andrew71423/IoT-Hackathon/wiki/3.-Vorgehen-Prototyp-Implementierung)
+[4. Vorgehen Prototyp Implementierung](https://github.com/Andrew71423/IoT-Hackathon/wiki/4.-Vorgehen-Prototyp-Implementierung)
 
-[4. MVP](https://github.com/Andrew71423/IoT-Hackathon/wiki/4.-MVP)
+[5. MVP](https://github.com/Andrew71423/IoT-Hackathon/wiki/5.-MVP)
 
-[5. Bezug zu den Inhalten der IoT Vorlesung](https://github.com/Andrew71423/IoT-Hackathon/wiki/5.-Bezug-zu-den-Inhalten-der-IoT-Vorlesung)
+[6. Bezug zu den Inhalten der IoT Vorlesung](https://github.com/Andrew71423/IoT-Hackathon/wiki/6.-Bezug-zu-den-Inhalten-der-IoT-Vorlesung)
 
-[6. Anhang](https://github.com/Andrew71423/IoT-Hackathon/wiki/6.-Anhang)
+[7. Anhang](https://github.com/Andrew71423/IoT-Hackathon/wiki/7.-Anhang)

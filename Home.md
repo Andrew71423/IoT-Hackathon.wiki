@@ -4,7 +4,7 @@ Documentation of the IoT Hackathon
 
 June, 30th, 2020 - HHZ Böblingen, Prof. Decker
 
-Team: Alessio Dal Cero, Robert Moleda, Damiano Squillante, Alex Maks, Andreas Knoll
+**Team: Alessio Dal Cero, Robert Moleda, Damiano Squillante, Alex Maks, Andreas Knoll**
 
 ![](https://cdn.handelszeitung.ch/sites/default/files/styles/16x9_280/public/schweiz_homeoffice.jpg)
 

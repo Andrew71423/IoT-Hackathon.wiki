@@ -37,6 +37,8 @@ Team: Alessio Dal Cero, Robert Moleda, Damiano Squillante, Alex Maks, Andreas Kn
 
 [2. Konzeption/Anwendungsidee](https://github.com/Andrew71423/IoT-Hackathon/wiki/2.-Konzeption-und-Anwendungsidee)
 
+[2.1 Service Design](https://github.com/Andrew71423/IoT-Hackathon/wiki/2.1-Service-Design)
+
 [3. Vorgehen Prototyp Implementierung](https://github.com/Andrew71423/IoT-Hackathon/wiki/3.-Vorgehen-Prototyp-Implementierung)
 
 [4. Bezug zu den Inhalten der IoT Vorlesung](https://github.com/Andrew71423/IoT-Hackathon/wiki/4.-Bezug-zu-den-Inhalten-der-IoT-Vorlesung)

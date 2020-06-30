@@ -1,4 +1,6 @@
-# Documentation of the IoT Hackathon
+# Smart Home Office
+
+Documentation of the IoT Hackathon
 
 June, 30th, 2020 - HHZ Böblingen, Prof. Decker
 
